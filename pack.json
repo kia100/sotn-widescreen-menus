@@ -1,0 +1,138 @@
+{
+  "formatVersion": 1,
+  "id": "extended-screens",
+  "name": "Extended Screens",
+  "version": "0.1",
+  "description": "Features extended, widescreen-firendly screens.",
+  "priority": 0,
+  "textures": [
+    {
+      "index": "e79a048d18beac75",
+      "file": "textures/e79a048d18beac75.png",
+      "expand": [
+        "left"
+      ]
+    },
+    {
+      "index": "5d0a3a63c8a4d0e8",
+      "file": "textures/5d0a3a63c8a4d0e8.png",
+      "expand": [
+        "right"
+      ]
+    },
+    {
+      "index": "497bcf9707365604",
+      "file": "textures/497bcf9707365604.png",
+      "filter": "linear",
+      "expand": [
+        "left"
+      ]
+    },
+    {
+      "index": "a5a77607cc78911c",
+      "file": "textures/a5a77607cc78911c.png",
+      "filter": "linear",
+      "expand": [
+        "right"
+      ]
+    },
+    {
+      "index": "7d11bab8b291bbd6",
+      "file": "textures/7d11bab8b291bbd6.png",
+      "expand": [
+        "right"
+      ]
+    },
+    {
+      "index": "0009d0639c7efc3b",
+      "file": "textures/0009d0639c7efc3b.png",
+      "expand": [
+        "right"
+      ]
+    },
+    {
+      "index": "ac6d04dd968b34ca",
+      "file": "textures/ac6d04dd968b34ca.png",
+      "expand": [
+        "right"
+      ]
+    },
+    {
+      "index": "2f4607715c2430b5",
+      "file": "textures/2f4607715c2430b5.png",
+      "expand": [
+        "right"
+      ]
+    },
+    {
+      "index": "0f2ed027db61363b",
+      "file": "textures/0f2ed027db61363b.png",
+      "expand": [
+        "left"
+      ]
+    },
+    {
+      "index": "eefec906b21b2f34",
+      "file": "textures/eefec906b21b2f34.png",
+      "expand": [
+        "left"
+      ]
+    },
+    {
+      "index": "0597d46bdea2da02",
+      "file": "textures/0597d46bdea2da02.png",
+      "expand": [
+        "left"
+      ]
+    },
+    {
+      "index": "4f95fdcc37a8bbcf",
+      "file": "textures/4f95fdcc37a8bbcf.png",
+      "expand": [
+        "left"
+      ]
+    },
+    {
+      "index": "56a1213f3c70239b",
+      "file": "textures/56a1213f3c70239b.png",
+      "expand": [
+        "right"
+      ]
+    },
+    {
+      "index": "2ef097cc5d4462e2",
+      "file": "textures/2ef097cc5d4462e2.png",
+      "expand": [
+        "right"
+      ]
+    },
+    {
+      "index": "a517df2999e8c94b",
+      "file": "textures/a517df2999e8c94b.png",
+      "expand": [
+        "right"
+      ]
+    },
+    {
+      "index": "ee4c6beb3ffdbb14",
+      "file": "textures/ee4c6beb3ffdbb14.png",
+      "expand": [
+        "right"
+      ]
+    },
+    {
+      "index": "a97561860f914e47",
+      "file": "textures/a97561860f914e47.png",
+      "expand": [
+        "right"
+      ]
+    },
+    {
+      "index": "1e49f8212f94c66c",
+      "file": "textures/1e49f8212f94c66c.png",
+      "expand": [
+        "left"
+      ]
+    }
+  ]
+}
