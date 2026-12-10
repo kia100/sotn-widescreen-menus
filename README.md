@@ -1,3 +1,5 @@
+![Screenshot of the extended title screen](screenshot.PNG)
+
 # sotn-widescreen-menus
 Widescreen menus for SymphonyRecomp
 
