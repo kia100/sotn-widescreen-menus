@@ -1,3 +1,5 @@
+Important Note: This is an <strong>asset pack</strong>, and as such must be downloaded and placed in your `packs` folder to be used. To do so, download a zip and extract its contents to a directory in `packs\`, i.e. `sotn-widescreen-menu\`.
+
 ![Screenshot of the extended title screen](screenshot.PNG)
 
 # sotn-widescreen-menus
