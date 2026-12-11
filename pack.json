@@ -109,6 +109,22 @@
       "expand": [
         "left"
       ]
+    },
+    {
+      "index": "a517df2999e8c94b",
+      "file": "textures/a517df2999e8c94b.png",
+      "filter": "nearest",
+      "expand": [
+        "right"
+      ]
+    },
+    {
+      "index": "ee4c6beb3ffdbb14",
+      "file": "textures/ee4c6beb3ffdbb14.png",
+      "filter": "nearest",
+      "expand": [
+        "right"
+      ]
     }
   ]
 }
