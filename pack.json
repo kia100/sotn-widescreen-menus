@@ -3,6 +3,7 @@
   "id": "extended-screens",
   "name": "Extended Screens",
   "version": "0.1",
+  "author": "kia100",
   "description": "Features extended, widescreen-firendly screens.",
   "priority": 0,
   "textures": [
