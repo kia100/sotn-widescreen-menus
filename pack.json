@@ -9,6 +9,7 @@
     {
       "index": "e79a048d18beac75",
       "file": "textures/e79a048d18beac75.png",
+      "filter": "nearest",
       "expand": [
         "left"
       ]
@@ -16,6 +17,7 @@
     {
       "index": "5d0a3a63c8a4d0e8",
       "file": "textures/5d0a3a63c8a4d0e8.png",
+      "filter": "nearest",
       "expand": [
         "right"
       ]
@@ -93,43 +95,17 @@
       ]
     },
     {
-      "index": "56a1213f3c70239b",
-      "file": "textures/56a1213f3c70239b.png",
+      "index": "baef7e2535c4861b",
+      "file": "textures/baef7e2535c4861b.png",
+      "filter": "nearest",
       "expand": [
-        "right"
+        "left"
       ]
     },
     {
-      "index": "2ef097cc5d4462e2",
-      "file": "textures/2ef097cc5d4462e2.png",
-      "expand": [
-        "right"
-      ]
-    },
-    {
-      "index": "a517df2999e8c94b",
-      "file": "textures/a517df2999e8c94b.png",
-      "expand": [
-        "right"
-      ]
-    },
-    {
-      "index": "ee4c6beb3ffdbb14",
-      "file": "textures/ee4c6beb3ffdbb14.png",
-      "expand": [
-        "right"
-      ]
-    },
-    {
-      "index": "a97561860f914e47",
-      "file": "textures/a97561860f914e47.png",
-      "expand": [
-        "right"
-      ]
-    },
-    {
-      "index": "1e49f8212f94c66c",
-      "file": "textures/1e49f8212f94c66c.png",
+      "index": "c74767ffd4cad5cf",
+      "file": "textures/c74767ffd4cad5cf.png",
+      "filter": "nearest",
       "expand": [
         "left"
       ]
