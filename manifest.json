@@ -1,6 +1,6 @@
 {
-    "name": "Extended Screens for SoTN",
-    "version_number": "0.1",
+    "name": "Extended_Screens_for_SoTN",
+    "version_number": "0.1.0",
     "description": "A patch featuring widescreen-friendly backgrounds.",
 	  "website_url": "https://github.com/kia100/sotn-widescreen-menus",
     "dependencies": []
