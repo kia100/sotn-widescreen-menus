@@ -125,6 +125,22 @@
       "expand": [
         "right"
       ]
+    },
+    {
+      "index": "56a1213f3c70239b",
+      "file": "textures/56a1213f3c70239b.png",
+      "filter": "nearest",
+      "expand": [
+        "right"
+      ]
+    },
+    {
+      "index": "2ef097cc5d4462e2",
+      "file": "textures/2ef097cc5d4462e2.png",
+      "filter": "nearest",
+      "expand": [
+        "right"
+      ]
     }
   ]
 }
